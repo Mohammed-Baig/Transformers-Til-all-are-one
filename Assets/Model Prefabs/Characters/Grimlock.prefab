@@ -1,0 +1,373 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2966976393540119954
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4084265807702911710}
+  m_Layer: 0
+  m_Name: MuzzlePoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4084265807702911710
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2966976393540119954}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.3, z: 0.6}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 230986287342135352}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &3833516284389341267
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      propertyPath: m_RootOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.150909
+      objectReference: {fileID: 0}
+    - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      propertyPath: m_Name
+      value: Grimlock
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4084265807702911710}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -1690172913476103653}
+    - targetCorrespondingSourceObject: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -5354357136467553833}
+    - targetCorrespondingSourceObject: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8384934752182470840}
+    - targetCorrespondingSourceObject: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1132743705492706870}
+    - targetCorrespondingSourceObject: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4983131605281805711}
+    - targetCorrespondingSourceObject: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -6990867547814822011}
+    - targetCorrespondingSourceObject: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -8393460325746380957}
+    - targetCorrespondingSourceObject: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 99402067198712205}
+    - targetCorrespondingSourceObject: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8124837578299990292}
+    - targetCorrespondingSourceObject: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -1814383326116124133}
+    - targetCorrespondingSourceObject: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5427885337989155331}
+  m_SourcePrefab: {fileID: 100100000, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+--- !u!4 &230986287342135352 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+  m_PrefabInstance: {fileID: 3833516284389341267}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &612331638133879426 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4416926081852918481, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
+  m_PrefabInstance: {fileID: 3833516284389341267}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-1690172913476103653
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 612331638133879426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 246c80d34486c204bbb55d9d02abde98, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  maxHealth: 200
+  team: 1
+  drainable: 1
+  regenPerSecond: 0
+  regenDelay: 3
+  destroyOnDeath: 0
+  hideWhenDead: 0
+  autoReviveDelay: 3
+  showBar: 1
+  barInScreenCorner: 1
+  barHeight: 2.5
+--- !u!114 &-5354357136467553833
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 612331638133879426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 442fbb11b63f00249b2305cbe1b067fa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AbilityDebugHud
+--- !u!114 &8384934752182470840
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 612331638133879426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 560909b090dfb3149af950bbc0c20e93, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FormController
+  robotVisuals: []
+  altForms:
+  - name: Trex
+    prefab: {fileID: -1728835536880256410, guid: 558da075ba246c94e85d1b6cca9869fe, type: 3}
+    key: 0
+  allowManualTransform: 1
+  transformCooldown: 1
+  transformEffectPrefab: {fileID: 0}
+--- !u!114 &1132743705492706870
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 612331638133879426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08b8bc214595e894fb046027bd855203, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponController
+  weapon: {fileID: 11400000, guid: 240a9a1f9d30e6440a0645085f398609, type: 2}
+  muzzlePoint: {fileID: 0}
+  reloadKey: 32
+  showAmmoHud: 1
+  reticle: {fileID: 0}
+  aimMaxDistance: 100
+  aimLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &4983131605281805711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 612331638133879426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e47aa9239b572d43a6fbb06a7c60a57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HandShieldAbility
+  slot: 3
+  cooldown: 0
+  size: {x: 2.2, y: 2.2, z: 0.25}
+  offset: {x: 0, y: 1.2, z: 1.4}
+  shieldHealth: 200
+  regenPerSecond: 25
+  brokenCooldown: 6
+  color: {r: 0.3, g: 0.6, b: 1, a: 1}
+  blocksAttacking: 1
+--- !u!114 &-6990867547814822011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 612331638133879426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04ac0f734fad1004a872ac3fc85d0afd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GrimlockMainAbility
+  slot: 0
+  cooldown: 10
+  stabCount: 3
+  stabInterval: 0.15
+  stabRange: 4
+  stabAngle: 60
+  stabDamage: 25
+  healPerStabPerTarget: 16
+  stabKnockback: 0
+  cooldownReductionPerHit: 0.5
+  cooldownReductionPerSwing: 2.5
+  executeThreshold: 0.3
+  executeHealBonus: 9
+  stabColor: {r: 1, g: 0.5, b: 0.1, a: 1}
+--- !u!114 &-8393460325746380957
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 612331638133879426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b72f44141ada8424bb5ac888ce443630, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GrimlockExplosiveAttack
+  slot: 1
+  cooldown: 12
+  throwRange: 30
+  previewColor: {r: 1, g: 0.3, b: 0.1, a: 1}
+  explosivePrefab: {fileID: 3268143672615255444, guid: b3b32db54aae4e047a18887a9678df59, type: 3}
+  explosionRadius: 5
+  explosionDamage: 50
+  explosionKnockback: 15
+  fuseTime: 0
+--- !u!114 &99402067198712205
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 612331638133879426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2443e4d4b7429844c9dedf89a8b7f427, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GrimlockDashStrike
+  slot: 2
+  cooldown: 10
+  dashDistance: 8
+  dashSpeed: 25
+  damage: 30
+  knockback: 8
+  hitRadius: 1.5
+  trailColor: {r: 1, g: 0.5, b: 0.1, a: 0.8}
+  trailDuration: 0.3
+--- !u!114 &8124837578299990292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 612331638133879426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d985589ec575c4489688656ede34147, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GrimlockTrexUltimate
+  slot: 4
+  cooldown: 0
+  chargeMax: 100
+  startingCharge: 100
+  chargePerSecond: 1
+  chargePerDamageDealt: 0.1
+  chargePerDamageTaken: 0.05
+  chargeWhileActive: 0
+  trexFormIndex: 0
+  duration: 45
+--- !u!114 &-1814383326116124133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 612331638133879426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d62d3b0bffdeae6498917cb277ccd842, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GrimlockTrexFireBreath
+  slot: 3
+  cooldown: 10
+  range: 12
+  damagePerSecond: 60
+  tickInterval: 0.1
+  knockback: 0
+  beamRadius: 1
+  fireColor: {r: 1, g: 0.4, b: 0.1, a: 0.8}
+  beamWidth: 0.5
+  aimHorizontalOffset: 0.2
+--- !u!114 &5427885337989155331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 612331638133879426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eac618739456ef94dabee4c6be862b8f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GrimlockTrexChomp
+  slot: 0
+  cooldown: 10
+  range: 5
+  coneAngle: 80
+  damage: 60
+  healPerTarget: 100
+  knockback: 6
+  cooldownReductionPerHit: 1
+  cooldownReductionPerMeleeSwing: 2.5
+  executeThreshold: 0.3
+  executeHealBonus: 15
+  chompColor: {r: 1, g: 0.3, b: 0.1, a: 1}

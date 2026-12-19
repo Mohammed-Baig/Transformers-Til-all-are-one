@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fba05efc9305ab244b9a8565b72dd915, type: 3}
+  m_Name: GrimlockSword
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  kind: 1
+  damage: 25
+  fireDelay: 0.4
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 40
+  projectilesPerShot: 1
+  spreadDegrees: 0
+  meleeRange: 3.5
+  meleeAngle: 110
+  meleeHitDelay: 0.12
+  meleeMaxTargets: 0
+  meleeKnockback: 0
+  lifestealFraction: 0
+  lifestealCapPerSwing: 25
+  shredAmount: 0
+  shredDuration: 6
+  swingColor: {r: 1, g: 0.85, b: 0.5, a: 1}
+  magazineSize: 0
+  reloadTime: 1.8
+  infiniteReserve: 1
+  reserveAmmo: 48
+  autoReload: 1
